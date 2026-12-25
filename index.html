@@ -11,7 +11,7 @@
   --bg:#070708;--surface:#111113;--surface2:#18181c;
   --border:rgba(255,255,255,0.07);
   --accent:#a78bfa;--accent2:#34d399;--accent3:#f472b6;
-  --text:#f0f0f0;--muted:#5a5a6e;
+  --text:#f0f0f0;--muted:#7a7a82;
   --font-head:'Syne',sans-serif;--font-mono:'Space Mono',monospace;
 }
 body{background:var(--bg);color:var(--text);font-family:var(--font-mono);line-height:1.6;overflow-x:hidden;}
@@ -156,13 +156,13 @@ footer{border-top:1px solid var(--border);padding:1.8rem 4rem;display:flex;justi
 <nav>
   <div class="nav-logo">VY.</div>
   <div class="nav-links">
-    <a onclick="goTo('hero')">home</a>
-    <a onclick="goTo('about')">about</a>
-    <a onclick="goTo('projects')">projects</a>
-    <a onclick="goTo('skills')">skills</a>
-    <a onclick="goTo('certifications')">certs</a>
-    <a onclick="goTo('education')">education</a>
-    <a onclick="goTo('contact')">contact</a>
+    <a onclick="goTo('hero')">Home</a>
+    <a onclick="goTo('about')">About</a>
+    <a onclick="goTo('projects')">Projects</a>
+    <a onclick="goTo('skills')">Skills</a>
+    <a onclick="goTo('certifications')">Certs</a>
+    <a onclick="goTo('education')">Education</a>
+    <a onclick="goTo('contact')">Contact</a>
   </div>
 </nav>
 
@@ -184,6 +184,10 @@ footer{border-top:1px solid var(--border);padding:1.8rem 4rem;display:flex;justi
       <div class="hero-cta">
         <button class="btn-primary" onclick="goTo('projects')">VIEW MY WORK</button>
         <button class="btn-ghost" onclick="goTo('contact')">GET IN TOUCH</button>
+        <button class="btn-primary" onclick="window.open('https://drive.google.com/file/d/1zs9cQc17eKS5bf3BHV9i_WdR7Dvyh3UT/view?usp=sharing', '_blank')">VIEW MY RESUME</button>
+
+</button>
+
       </div>
     </div>
     <div class="hero-portrait">
@@ -246,8 +250,8 @@ footer{border-top:1px solid var(--border);padding:1.8rem 4rem;display:flex;justi
     <h2 class="sec-title">Things I've <span>built.</span></h2>
   </div>
   <div class="projects-grid reveal reveal-delay">
-    <div class="project-card green">
-      <span class="project-arrow">↗</span>
+    <div class="project-card green onclick="window.open('https://github.com/vaibhavyadav2006/AI-based-real-estate-price-predictor, '_blank')">
+      <span class="project-arrow" >↗</span>
       <div class="project-num">001 <span class="project-status status-live">DEPLOYED</span></div>
       <div class="project-name">Real-Estate Price Predictor</div>
       <div class="project-desc">An interactive machine learning app that predicts real estate prices in India using Linear Regression, built with Python and deployed via Streamlit.</div>
@@ -257,7 +261,7 @@ footer{border-top:1px solid var(--border);padding:1.8rem 4rem;display:flex;justi
         <li>Interactive scatter plot overlaid with the regression line</li>
       </ul>
       <div class="project-tags">
-        <span class="tag green">Python</span><span class="tag green">Streamlit</span><span class="tag">Linear Regression</span>
+        <span class="tag green">Python</span><span class="tag green">Streamlit</span><span class="tag">Linear Regression</span> <span class="tag green" >Open Repo</span>
       </div>
     </div>
     <div class="project-card">
@@ -333,7 +337,12 @@ footer{border-top:1px solid var(--border);padding:1.8rem 4rem;display:flex;justi
   </div>
   <div class="info-grid reveal reveal-delay">
     <div class="info-card">
-      <h3>Programming with Generative AI <a style="color: #a78bfa;" style="" href="https://nptel.ac.in/noc/E_Certificate/NPTEL25CS137S105870105910949926"><h6>Click here to verify certificate</h6></a></h3>
+      <h3>Introduction to Large Language Models(NPTEL) <a style="color: #a78bfa;" style="" href="https://beta.nptel.ac.in/verify/NOC-WW8A-DQ0C-HZWPH"><h6>Click here to verify certificate</h6></a></h3>
+      <div class="meta">NPTEL · NOV 2025</div>
+      <img class="cert-img" src="Introduction to LLMs.png" alt="Introduction to LLMs certificate" loading="lazy">
+    </div>
+    <div class="info-card">
+      <h3>Programming with Generative AI(NPTEL) <a style="color: #a78bfa;" style="" href="https://nptel.ac.in/noc/E_Certificate/NPTEL25CS137S105870105910949926"><h6>Click here to verify certificate</h6></a></h3>
       <div class="meta">NPTEL · NOV 2025</div>
       <img class="cert-img" src="nptel_certificate_gen_ai.png" alt="Programming with Generative AI certificate" loading="lazy">
     </div>
